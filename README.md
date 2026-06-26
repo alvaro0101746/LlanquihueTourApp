@@ -34,7 +34,7 @@ GestorServicios: clase encargada de crear instancias de prueba de cada tipo de s
 
 Main: clase principal encargada de ejecutar el sistema y mostrar la información en consola utilizando toString().
 
-Ejecución
+# Ejecución
 
 Para ejecutar la aplicación, se debe abrir el proyecto en IntelliJ IDEA y ejecutar la clase Main.
 
